@@ -1,6 +1,6 @@
 # Reporte de métricas
 
-_Actualizado: 2026-12-16 (UTC)_
+_Actualizado: 2026-12-17 (UTC)_
 
 ## Resumen de cuentas (hoy)
 
